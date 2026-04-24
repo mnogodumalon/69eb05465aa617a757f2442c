@@ -1,0 +1,1 @@
+- Datei-Upload (datei_upload): hinweise[string/textarea], vertraulich[bool], vorname[string/text], nachname[string/text], email[string/email], organisation[string/text], datei_titel[string/text], datei_beschreibung[string/textarea], datei_typ[lookup/select], datei_version[string/text], upload_datum[date/date], binaerdatei[file]

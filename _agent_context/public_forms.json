@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "datei_upload",
+      "app_id": "69eb053a7ea8119f2f871a3c",
+      "path": "/rest/apps/69eb053a7ea8119f2f871a3c/records",
+      "allowed_fields": [
+        "hinweise",
+        "vertraulich",
+        "vorname",
+        "nachname",
+        "email",
+        "organisation",
+        "datei_titel",
+        "datei_beschreibung",
+        "datei_typ",
+        "datei_version",
+        "upload_datum"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Datei-Upload — Formular"
+    }
+  ]
+}
